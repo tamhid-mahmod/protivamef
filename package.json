@@ -27,7 +27,7 @@
     "postinstall": "prisma generate"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.7.4",
