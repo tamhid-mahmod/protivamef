@@ -1,5 +1,7 @@
 import { MainLayout } from 'src/layouts/main';
 
+import { ReNew } from 'src/sections/renew';
+
 // ----------------------------------------------------------------------
 
 type Props = {
@@ -7,5 +9,9 @@ type Props = {
 };
 
 export default function Layout({ children }: Props) {
-  return <MainLayout>{children}</MainLayout>;
+  return (
+    <ReNew expiryDate="10 December 2026">
+      <MainLayout>{children}</MainLayout>
+    </ReNew>
+  );
 }
