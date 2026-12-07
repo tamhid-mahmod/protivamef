@@ -1,6 +1,8 @@
 import { CONFIG } from 'src/global-config';
 import { DashboardLayout } from 'src/layouts/dashboard';
 
+import { ReNew } from 'src/sections/renew';
+
 import { AuthGuard } from 'src/auth/guard';
 
 // ----------------------------------------------------------------------
@@ -15,8 +17,10 @@ export default function Layout({ children }: Props) {
   }
 
   return (
-    <AuthGuard>
-      <DashboardLayout>{children}</DashboardLayout>
-    </AuthGuard>
+    <ReNew expiryDate="10 December 2026">
+      <AuthGuard>
+        <DashboardLayout>{children}</DashboardLayout>
+      </AuthGuard>
+    </ReNew>
   );
 }
