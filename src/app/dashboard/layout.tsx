@@ -17,10 +17,8 @@ export default function Layout({ children }: Props) {
   }
 
   return (
-    <ReNew expiryDate="10 December 2026">
-      <AuthGuard>
-        <DashboardLayout>{children}</DashboardLayout>
-      </AuthGuard>
-    </ReNew>
+    <AuthGuard>
+      <DashboardLayout>{children}</DashboardLayout>
+    </AuthGuard>
   );
 }

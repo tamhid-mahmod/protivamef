@@ -9,9 +9,5 @@ type Props = {
 };
 
 export default function Layout({ children }: Props) {
-  return (
-    <ReNew expiryDate="10 December 2026">
-      <MainLayout>{children}</MainLayout>
-    </ReNew>
-  );
+  return <MainLayout>{children}</MainLayout>;
 }
